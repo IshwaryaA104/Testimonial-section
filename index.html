@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials Section</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="testimonials" aria-labelledby="t-heading">
+    <header class="t-head">
+      <h2 id="t-heading">Kind words from people we've worked with</h2>
+      <p>Real feedback from customers across design, teaching and small business.</p>
+    </header>
+
+    <!-- Filter buttons -->
+    <div class="filters" role="group" aria-label="Filter testimonials">
+      <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter" data-filter="design" aria-pressed="false">Design</button>
+      <button class="filter" data-filter="business" aria-pressed="false">Business</button>
+      <button class="filter" data-filter="education" aria-pressed="false">Education</button>
+    </div>
+
+    <!-- Cards are rendered by script.js -->
+    <div class="grid" id="grid" aria-live="polite"></div>
+
+    <!-- Featured slider -->
+    <div class="slider" aria-roledescription="carousel" aria-label="Featured testimonials">
+      <button class="nav prev" id="prev" aria-label="Previous testimonial">&#8592;</button>
+      <figure class="slide" id="slide">
+        <blockquote id="slide-quote"></blockquote>
+        <figcaption id="slide-author"></figcaption>
+      </figure>
+      <button class="nav next" id="next" aria-label="Next testimonial">&#8594;</button>
+      <div class="dots" id="dots" role="tablist" aria-label="Choose testimonial"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
